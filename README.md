@@ -1,23 +1,111 @@
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jkhush04) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@khushi jain) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jkhush2804@gmail.com) 
-
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Vitest](https://img.shields.io/badge/-Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=jkhush04&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=jkhush04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=jkhush04&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=jkhush04&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=jkhush04&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6DA55F,100:0077B5&height=200&section=header&text=Khushi%20Jain&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20%E2%86%92%20Java%20%26%20Spring%20Boot&descAlignY=58" width="100%"/>
+ 
+<div align="center">
+ 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6DA55F&center=true&vCenter=true&width=650&lines=Building+full-stack+apps+with+MERN;Learning+Java+%26+Spring+Boot+by+building+real+projects;Open+to+Java+Developer+roles)](https://git.io/typing-svg)
+ 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jkhush04)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jkhush2804@gmail.com)
+ 
+</div>
+ 
 ---
-[![](https://visitcount.itsvg.in/api?id=jkhush04&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
+## 👩‍💻 About Me
+ 
+I build full-stack web applications. I started with the **MERN stack** and I'm now going deeper into **Java and Spring Boot**, building REST APIs with JWT authentication, role-based access control and PostgreSQL.
+ 
+- 🎯 **Looking for:** Java Developer / internship roles
+- 🌱 **Currently learning:** Spring Boot, Spring Security, JPA/Hibernate, Docker
+- 🔭 **Currently building:** a Jira-like Bug Tracker (Spring Boot + React) and a 1-on-1 Mentor–Student platform
+- 💬 **Ask me about:** React, Node.js, REST API design, MongoDB, PostgreSQL
+ 
+---
+ 
+## 🚀 Featured Projects
+ 
+<table>
+<tr>
+<td width="50%" valign="top">
+ 
+### 🔐 [TaskFlow API](https://github.com/jkhush04/Taskflow-API)
+Project and task management REST API with **role-based access (Admin / Manager / Member)**, JWT authentication and an automated deadline-reminder scheduler.
+ 
+`Java 21` `Spring Boot 3` `Spring Security` `PostgreSQL` `Flyway` `Docker`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### 🐞 [Bug / Issue Tracker](https://github.com/jkhush04/<bug-tracker-repo>) *(in progress)*
+Jira-like tracker with projects, team members, issue assignment and status, comments, filters and pagination, and a **drag-and-drop Kanban board**.
+ 
+`Spring Boot` `JWT` `JPA` `PostgreSQL` `React` `Tailwind` `dnd-kit`
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
+### 🤖 [OpenChat](https://github.com/jkhush04/OpenChat_v1)
+A **RAG-based chat app** that answers questions from your own documents. Being extended with **MCP tools** so it can fetch real-time data and act on it.
+ 
+`RAG` `LLM` `Vector Search` `MCP`
+ 
+</td>
+<td width="50%" valign="top">
+ 
+### 🧬 [MyGit](https://github.com/jkhush04/<mygit-repo>)
+A GitHub clone with its own **CLI git engine** (`init`, `add`, `commit`, `push`, `pull`, `revert`) backed by AWS S3, plus a web app for repos, issues and user profiles.
+ 
+`MongoDB` `Express` `React` `Node.js` `AWS S3` `Socket.io`
+ 
+</td>
+</tr>
+</table>
+ 
+---
+ 
+## 🛠️ Tech Stack
+ 
+**☕ Java & Backend**
+ 
+![Backend](https://skillicons.dev/icons?i=java,spring,nodejs,express,postgres,mysql,mongodb,redis&perline=8)
+ 
+**🎨 Frontend**
+ 
+![Frontend](https://skillicons.dev/icons?i=js,react,redux,vite,tailwind,bootstrap,html,css&perline=8)
+ 
+**🧰 Tools & DevOps**
+ 
+![Tools](https://skillicons.dev/icons?i=git,github,docker,postman,aws,linux,bash,vscode&perline=8)
+ 
+---
+ 
+## 📊 GitHub Stats
+ 
+<div align="center">
+ 
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=jkhush04&show_icons=true&theme=radical&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jkhush04&layout=compact&theme=radical&hide_border=true" />
+ 
+<img src="https://streak-stats.demolab.com?user=jkhush04&theme=radical&hide_border=true" />
+ 
+</div>
+ 
+---
+ 
+## 🐍 Contribution Snake
+ 
+<img src="https://raw.githubusercontent.com/jkhush04/jkhush04/output/github-contribution-grid-snake-dark.svg" width="100%" />
+ 
+---
+ 
+<div align="center">
+ 
+### 📫 Let's connect
+Open to Java Developer opportunities. Feel free to reach out on [LinkedIn](https://linkedin.com/in/jkhush04) or [email](mailto:jkhush2804@gmail.com).
+ 
+</div>
+ 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0077B5,100:6DA55F&height=100&section=footer" width="100%"/>
+ 
